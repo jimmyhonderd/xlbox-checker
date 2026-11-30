@@ -1,6 +1,18 @@
 {
  "bekend": {
-  "Arnhem": {},
+  "Arnhem": {
+   "https://xlboxnederland.nl/garagebox/arnhem-2-04/": {
+    "kenmerken": [
+     "15 m²",
+     "2e etage",
+     "250cm (H)",
+     "355x421x300 (LxBxH)"
+    ],
+    "prijs": "€ 190,00",
+    "titel": "2.04-Arnhem",
+    "url": "https://xlboxnederland.nl/garagebox/arnhem-2-04/"
+   }
+  },
   "Nijmegen": {
    "https://xlboxnederland.nl/garagebox/nijmegen-1-06a/": {
     "kenmerken": [
@@ -24,6 +36,17 @@
     "titel": "1.06B-Nijmegen",
     "url": "https://xlboxnederland.nl/garagebox/nijmegen-1-06b/"
    },
+   "https://xlboxnederland.nl/garagebox/nijmegen-1-09-te-huur-vanaf-18-december/": {
+    "kenmerken": [
+     "35 m²",
+     "1e etage",
+     "250cm (H)",
+     "880x400x275 (LxBxH)"
+    ],
+    "prijs": "€ 432,00",
+    "titel": "1.09 Te huur vanaf 18 december-Nijmegen",
+    "url": "https://xlboxnederland.nl/garagebox/nijmegen-1-09-te-huur-vanaf-18-december/"
+   },
    "https://xlboxnederland.nl/garagebox/nijmegen-1-20/": {
     "kenmerken": [
      "21 m²",
@@ -45,17 +68,6 @@
     "prijs": "€ 198,00",
     "titel": "2.14a-Nijmegen",
     "url": "https://xlboxnederland.nl/garagebox/nijmegen-2-14a-2/"
-   },
-   "https://xlboxnederland.nl/garagebox/nijmegen-2-20/": {
-    "kenmerken": [
-     "31 m²",
-     "2e etage",
-     "250cm (H)",
-     "516x600x275 (LxBxH)"
-    ],
-    "prijs": "€ 378,00",
-    "titel": "2.20 -Nijmegen",
-    "url": "https://xlboxnederland.nl/garagebox/nijmegen-2-20/"
    },
    "https://xlboxnederland.nl/garagebox/nijmegen-2-26/": {
     "kenmerken": [
@@ -79,28 +91,6 @@
     "titel": "2.33 -Nijmegen",
     "url": "https://xlboxnederland.nl/garagebox/nijmegen-2-33/"
    },
-   "https://xlboxnederland.nl/garagebox/nijmegen-3-04/": {
-    "kenmerken": [
-     "18 m²",
-     "3e etage",
-     "230cm (H)",
-     "499x366x250 (LxBxH)"
-    ],
-    "prijs": "€ 227,00",
-    "titel": "3.04-Nijmegen",
-    "url": "https://xlboxnederland.nl/garagebox/nijmegen-3-04/"
-   },
-   "https://xlboxnederland.nl/garagebox/nijmegen-3-08/": {
-    "kenmerken": [
-     "54 m²",
-     "3e etage",
-     "230cm (H)",
-     "513x1050x250 (LxBxH)"
-    ],
-    "prijs": "€ 623,00",
-    "titel": "3.08-Nijmegen",
-    "url": "https://xlboxnederland.nl/garagebox/nijmegen-3-08/"
-   },
    "https://xlboxnederland.nl/garagebox/nijmegen-3-14e/": {
     "kenmerken": [
      "15 m²",
@@ -122,17 +112,6 @@
     "prijs": "€ 225,00",
     "titel": "3.19-Nijmegen",
     "url": "https://xlboxnederland.nl/garagebox/nijmegen-3-19/"
-   },
-   "https://xlboxnederland.nl/garagebox/nijmegen-3-32-2/": {
-    "kenmerken": [
-     "13 m²",
-     "3e etage",
-     "230cm (H)",
-     "331x400x250 (LxBxH)"
-    ],
-    "prijs": "€ 164,00",
-    "titel": "3.32-Nijmegen",
-    "url": "https://xlboxnederland.nl/garagebox/nijmegen-3-32-2/"
    },
    "https://xlboxnederland.nl/garagebox/nijmegen-3-36/": {
     "kenmerken": [
@@ -177,6 +156,17 @@
     "prijs": "€ 1.100,00",
     "titel": "U-04-Nijmegen",
     "url": "https://xlboxnederland.nl/garagebox/nijmegen-u-04/"
+   },
+   "https://xlboxnederland.nl/garagebox/nijmegen-u-08-huurprijs-1-en-2e-maand-e-49750/": {
+    "kenmerken": [
+     "79 m²",
+     "b.g.",
+     "350cm (H)",
+     "818x500x350 (LxBxH)"
+    ],
+    "prijs": "€ 995,00",
+    "titel": "U-08 Huurprijs 1 en 2e maand € 497,50-Nijmegen",
+    "url": "https://xlboxnederland.nl/garagebox/nijmegen-u-08-huurprijs-1-en-2e-maand-e-49750/"
    }
   }
  },
@@ -185,11 +175,23 @@
  "hartslag": "2026-11-30",
  "locaties": {
   "Arnhem": {
-   "aantal": 0,
-   "boxen": []
+   "aantal": 1,
+   "boxen": [
+    {
+     "kenmerken": [
+      "15 m²",
+      "2e etage",
+      "250cm (H)",
+      "355x421x300 (LxBxH)"
+     ],
+     "prijs": "€ 190,00",
+     "titel": "2.04-Arnhem",
+     "url": "https://xlboxnederland.nl/garagebox/arnhem-2-04/"
+    }
+   ]
   },
   "Gouda": {
-   "aantal": 40,
+   "aantal": 38,
    "boxen": [
     {
      "kenmerken": [
@@ -287,8 +289,8 @@
       "600x405x300 (LxBxH)"
      ],
      "prijs": "€ 350,00",
-     "titel": "2.13 (101) -Gouda",
-     "url": "https://xlboxnederland.nl/garagebox/gouda-2-13-101/"
+     "titel": "2.13 (101) 1e mnd gratis-Gouda",
+     "url": "https://xlboxnederland.nl/garagebox/gouda-2-13-101-1e-mnd-gratis/"
     },
     {
      "kenmerken": [
@@ -311,17 +313,6 @@
      "prijs": "€ 200,00",
      "titel": "2.26C (114) 1e mnd gratis-Gouda",
      "url": "https://xlboxnederland.nl/garagebox/gouda-2-26c-114-1e-mnd-gratis/"
-    },
-    {
-     "kenmerken": [
-      "11 m²",
-      "2e etage",
-      "275cm (H)",
-      "265x400x300 (LxBxH)"
-     ],
-     "prijs": "€ 180,00",
-     "titel": "2.33 (142)-Gouda",
-     "url": "https://xlboxnederland.nl/garagebox/gouda-2-33-142/"
     },
     {
      "kenmerken": [
@@ -402,14 +393,25 @@
     },
     {
      "kenmerken": [
+      "13 m²",
+      "2e etage",
+      "275cm (H)",
+      "345x365x300 (LxBxH)"
+     ],
+     "prijs": "€ 200,00",
+     "titel": "2.83 (177)-Gouda",
+     "url": "https://xlboxnederland.nl/garagebox/gouda-2-83-177/"
+    },
+    {
+     "kenmerken": [
       "24 m²",
       "3e etage",
       "275cm (H)",
       "600x400x300 (LxBxH)"
      ],
      "prijs": "€ 340,00",
-     "titel": "3.11 (192)-Gouda",
-     "url": "https://xlboxnederland.nl/garagebox/gouda-3-11-192/"
+     "titel": "3.11 (192) 1e mnd gratis-Gouda",
+     "url": "https://xlboxnederland.nl/garagebox/gouda-3-11-192-1e-mnd-gratis/"
     },
     {
      "kenmerken": [
@@ -523,25 +525,14 @@
     },
     {
      "kenmerken": [
-      "22 m²",
-      "3e etage",
-      "275cm (H)",
-      "595x365x300 (LxBxH)"
-     ],
-     "prijs": "€ 295,00",
-     "titel": "3.77 (259) 1E MND GRATIS-Gouda",
-     "url": "https://xlboxnederland.nl/garagebox/gouda-3-77-259-1e-mnd-gratis/"
-    },
-    {
-     "kenmerken": [
-      "13 m²",
+      "12 m²",
       "4e etage",
       "275cm (H)",
-      "395x321x300 (LxBxH)"
+      "395x305x300 (LxBxH)"
      ],
-     "prijs": "€ 205,00",
-     "titel": "4.01B (275) Eerste maand gratis-Gouda",
-     "url": "https://xlboxnederland.nl/garagebox/gouda-4-01b-275-eerste-maand-gratis/"
+     "prijs": "€ 180,00",
+     "titel": "4.03 (277)-Gouda",
+     "url": "https://xlboxnederland.nl/garagebox/gouda-4-03-277/"
     },
     {
      "kenmerken": [
@@ -589,17 +580,6 @@
     },
     {
      "kenmerken": [
-      "21 m²",
-      "4e etage",
-      "275cm (H)",
-      "525x395x300 (LxBxH)"
-     ],
-     "prijs": "€ 289,00",
-     "titel": "4.46 (321) 2x MND GRATIS-Gouda",
-     "url": "https://xlboxnederland.nl/garagebox/gouda-4-46-321-2x-mnd-gratis/"
-    },
-    {
-     "kenmerken": [
       "72 m²",
       "4e etage",
       "275cm (H)",
@@ -638,7 +618,7 @@
    "boxen": []
   },
   "Lelystad": {
-   "aantal": 89,
+   "aantal": 88,
    "boxen": [
     {
      "kenmerken": [
@@ -694,17 +674,6 @@
      "prijs": "€ 263,00",
      "titel": "108-Lelystad",
      "url": "https://xlboxnederland.nl/garagebox/lelystad-108/"
-    },
-    {
-     "kenmerken": [
-      "18 m²",
-      "b.g.",
-      "325cm (H)",
-      "600x300x350 (LxBxH)"
-     ],
-     "prijs": "€ 270,00",
-     "titel": "11-Lelystad",
-     "url": "https://xlboxnederland.nl/garagebox/lelystad-11/"
     },
     {
      "kenmerken": [
@@ -1104,6 +1073,17 @@
     },
     {
      "kenmerken": [
+      "15 m²",
+      "b.g.",
+      "325cm (H)",
+      "510x286x350 (LxBxH)"
+     ],
+     "prijs": "€ 231,00",
+     "titel": "18 1e maand gratis-Lelystad",
+     "url": "https://xlboxnederland.nl/garagebox/lelystad-18-1e-maand-gratis/"
+    },
+    {
+     "kenmerken": [
       "18 m²",
       "2e etage",
       "325cm (H)",
@@ -1154,8 +1134,8 @@
       "555x400x350 (LxBxH)"
      ],
      "prijs": "€ 303,00",
-     "titel": "188-Lelystad",
-     "url": "https://xlboxnederland.nl/garagebox/lelystad-188/"
+     "titel": "188 gratis 1e en 2e maand huur-Lelystad",
+     "url": "https://xlboxnederland.nl/garagebox/lelystad-188-gratis-1e-en-2e-maand-huur/"
     },
     {
      "kenmerken": [
@@ -1165,8 +1145,8 @@
       "563x360x350 (LxBxH)"
      ],
      "prijs": "€ 292,00",
-     "titel": "19-Lelystad",
-     "url": "https://xlboxnederland.nl/garagebox/lelystad-19/"
+     "titel": "19 Gratis 1e en 2e maand huur-Lelystad",
+     "url": "https://xlboxnederland.nl/garagebox/lelystad-19-gratis-1e-en-2e-maand-huur/"
     },
     {
      "kenmerken": [
@@ -1220,8 +1200,8 @@
       "563x360x350 (LxBxH)"
      ],
      "prijs": "€ 292,00",
-     "titel": "20-Lelystad",
-     "url": "https://xlboxnederland.nl/garagebox/lelystad-20/"
+     "titel": "20 Gratis 1e en 2e maand huur-Lelystad",
+     "url": "https://xlboxnederland.nl/garagebox/lelystad-20-gratis-1e-en-2e-maand-huur/"
     },
     {
      "kenmerken": [
@@ -1242,17 +1222,6 @@
       "563x305x350 (LxBxH)"
      ],
      "prijs": "€ 255,00",
-     "titel": "22-Lelystad",
-     "url": "https://xlboxnederland.nl/garagebox/lelystad-22/"
-    },
-    {
-     "kenmerken": [
-      "17 m²",
-      "b.g.",
-      "325cm (H)",
-      "563x305x350 (LxBxH)"
-     ],
-     "prijs": "€ 230,00",
      "titel": "23 huur 1e maand GRATIS-Lelystad",
      "url": "https://xlboxnederland.nl/garagebox/lelystad-23-huur-1e-maand-gratis/"
     },
@@ -1264,8 +1233,8 @@
       "510x395x350 (LxBxH)"
      ],
      "prijs": "€ 292,00",
-     "titel": "44-Lelystad",
-     "url": "https://xlboxnederland.nl/garagebox/lelystad-44/"
+     "titel": "44 Gratis 1e en 2e maand huur-Lelystad",
+     "url": "https://xlboxnederland.nl/garagebox/lelystad-44-gratis-1e-en-2e-maand-huur/"
     },
     {
      "kenmerken": [
@@ -1291,14 +1260,14 @@
     },
     {
      "kenmerken": [
-      "22 m²",
+      "31 m²",
       "b.g.",
       "325cm (H)",
-      "555x400x350 (LxBxH)"
+      "784x400x350 (LxBxH)"
      ],
-     "prijs": "€ 321,00",
-     "titel": "58-Lelystad",
-     "url": "https://xlboxnederland.nl/garagebox/lelystad-58/"
+     "prijs": "€ 439,00",
+     "titel": "55 gratis 1e en 2e maand huur-Lelystad",
+     "url": "https://xlboxnederland.nl/garagebox/lelystad-55-gratis-1e-en-2e-maand-huur/"
     },
     {
      "kenmerken": [
@@ -1308,8 +1277,19 @@
       "555x400x350 (LxBxH)"
      ],
      "prijs": "€ 321,00",
-     "titel": "59-Lelystad",
-     "url": "https://xlboxnederland.nl/garagebox/lelystad-59/"
+     "titel": "58 Gratis 1e en 2e maand huur-Lelystad",
+     "url": "https://xlboxnederland.nl/garagebox/lelystad-58-gratis-1e-en-2e-maand-huur/"
+    },
+    {
+     "kenmerken": [
+      "22 m²",
+      "b.g.",
+      "325cm (H)",
+      "555x400x350 (LxBxH)"
+     ],
+     "prijs": "€ 321,00",
+     "titel": "59 Gratis 1e en 2e maand huur-Lelystad",
+     "url": "https://xlboxnederland.nl/garagebox/lelystad-59-gratis-1e-en-2e-maand-huur/"
     },
     {
      "kenmerken": [
@@ -1330,8 +1310,8 @@
       "555x400x350 (LxBxH)"
      ],
      "prijs": "€ 321,00",
-     "titel": "60-Lelystad",
-     "url": "https://xlboxnederland.nl/garagebox/lelystad-60/"
+     "titel": "60 Gratis 1e en 2e maand huur-Lelystad",
+     "url": "https://xlboxnederland.nl/garagebox/lelystad-60-gratis-1e-en-2e-maand-huur/"
     },
     {
      "kenmerken": [
@@ -1456,17 +1436,6 @@
     },
     {
      "kenmerken": [
-      "20 m²",
-      "1e etage",
-      "325cm (H)",
-      "519x392x350 (LxBxH)"
-     ],
-     "prijs": "€ 283,00",
-     "titel": "75-Lelystad",
-     "url": "https://xlboxnederland.nl/garagebox/lelystad-75-2/"
-    },
-    {
-     "kenmerken": [
       "39 m²",
       "1e etage",
       "325cm (H)",
@@ -1495,8 +1464,8 @@
       "600x400x350 (LxBxH)"
      ],
      "prijs": "€ 350,00",
-     "titel": "8-Lelystad",
-     "url": "https://xlboxnederland.nl/garagebox/lelystad-8/"
+     "titel": "8 Gratis 1e en 2e maand huur-Lelystad",
+     "url": "https://xlboxnederland.nl/garagebox/lelystad-8-gratis-1e-en-2e-maand-huur/"
     },
     {
      "kenmerken": [
@@ -1517,8 +1486,8 @@
       "784x520x350 (LxBxH)"
      ],
      "prijs": "€ 581,00",
-     "titel": "81-Lelystad",
-     "url": "https://xlboxnederland.nl/garagebox/lelystad-81/"
+     "titel": "81 Huur korting 100 euro-Lelystad",
+     "url": "https://xlboxnederland.nl/garagebox/lelystad-81-huur-korting-100-euro/"
     },
     {
      "kenmerken": [
@@ -1622,7 +1591,7 @@
    ]
   },
   "Nijmegen": {
-   "aantal": 16,
+   "aantal": 14,
    "boxen": [
     {
      "kenmerken": [
@@ -1648,6 +1617,17 @@
     },
     {
      "kenmerken": [
+      "35 m²",
+      "1e etage",
+      "250cm (H)",
+      "880x400x275 (LxBxH)"
+     ],
+     "prijs": "€ 432,00",
+     "titel": "1.09 Te huur vanaf 18 december-Nijmegen",
+     "url": "https://xlboxnederland.nl/garagebox/nijmegen-1-09-te-huur-vanaf-18-december/"
+    },
+    {
+     "kenmerken": [
       "21 m²",
       "1e etage",
       "250cm (H)",
@@ -1667,17 +1647,6 @@
      "prijs": "€ 198,00",
      "titel": "2.14a-Nijmegen",
      "url": "https://xlboxnederland.nl/garagebox/nijmegen-2-14a-2/"
-    },
-    {
-     "kenmerken": [
-      "31 m²",
-      "2e etage",
-      "250cm (H)",
-      "516x600x275 (LxBxH)"
-     ],
-     "prijs": "€ 378,00",
-     "titel": "2.20 -Nijmegen",
-     "url": "https://xlboxnederland.nl/garagebox/nijmegen-2-20/"
     },
     {
      "kenmerken": [
@@ -1703,28 +1672,6 @@
     },
     {
      "kenmerken": [
-      "18 m²",
-      "3e etage",
-      "230cm (H)",
-      "499x366x250 (LxBxH)"
-     ],
-     "prijs": "€ 227,00",
-     "titel": "3.04-Nijmegen",
-     "url": "https://xlboxnederland.nl/garagebox/nijmegen-3-04/"
-    },
-    {
-     "kenmerken": [
-      "54 m²",
-      "3e etage",
-      "230cm (H)",
-      "513x1050x250 (LxBxH)"
-     ],
-     "prijs": "€ 623,00",
-     "titel": "3.08-Nijmegen",
-     "url": "https://xlboxnederland.nl/garagebox/nijmegen-3-08/"
-    },
-    {
-     "kenmerken": [
       "15 m²",
       "3e etage",
       "230cm (H)",
@@ -1744,17 +1691,6 @@
      "prijs": "€ 225,00",
      "titel": "3.19-Nijmegen",
      "url": "https://xlboxnederland.nl/garagebox/nijmegen-3-19/"
-    },
-    {
-     "kenmerken": [
-      "13 m²",
-      "3e etage",
-      "230cm (H)",
-      "331x400x250 (LxBxH)"
-     ],
-     "prijs": "€ 164,00",
-     "titel": "3.32-Nijmegen",
-     "url": "https://xlboxnederland.nl/garagebox/nijmegen-3-32-2/"
     },
     {
      "kenmerken": [
@@ -1799,11 +1735,22 @@
      "prijs": "€ 1.100,00",
      "titel": "U-04-Nijmegen",
      "url": "https://xlboxnederland.nl/garagebox/nijmegen-u-04/"
+    },
+    {
+     "kenmerken": [
+      "79 m²",
+      "b.g.",
+      "350cm (H)",
+      "818x500x350 (LxBxH)"
+     ],
+     "prijs": "€ 995,00",
+     "titel": "U-08 Huurprijs 1 en 2e maand € 497,50-Nijmegen",
+     "url": "https://xlboxnederland.nl/garagebox/nijmegen-u-08-huurprijs-1-en-2e-maand-e-49750/"
     }
    ]
   },
   "Rotterdam": {
-   "aantal": 122,
+   "aantal": 140,
    "boxen": [
     {
      "kenmerken": [
@@ -1863,6 +1810,17 @@
     {
      "kenmerken": [
       "21 m²",
+      "1e etage",
+      "275cm (H)",
+      "525x405x300 (LxBxH)"
+     ],
+     "prijs": "€ 368,00",
+     "titel": "118-Rotterdam",
+     "url": "https://xlboxnederland.nl/garagebox/rotterdam-118/"
+    },
+    {
+     "kenmerken": [
+      "21 m²",
       "2e etage",
       "275cm (H)",
       "710x300x300 (LxBxH)"
@@ -1901,8 +1859,8 @@
       "710x300x300 (LxBxH)"
      ],
      "prijs": "€ 350,00",
-     "titel": "133-Rotterdam",
-     "url": "https://xlboxnederland.nl/garagebox/rotterdam-133/"
+     "titel": "133 eerste 2 maand gratis-Rotterdam",
+     "url": "https://xlboxnederland.nl/garagebox/rotterdam-133-eerste-2-maand-gratis/"
     },
     {
      "kenmerken": [
@@ -1945,8 +1903,8 @@
       "352x467x300 (LxBxH)"
      ],
      "prijs": "€ 267,00",
-     "titel": "142-Rotterdam",
-     "url": "https://xlboxnederland.nl/garagebox/rotterdam-142/"
+     "titel": "142 eerste maand gratis-Rotterdam",
+     "url": "https://xlboxnederland.nl/garagebox/rotterdam-142-eerste-maand-gratis/"
     },
     {
      "kenmerken": [
@@ -1969,6 +1927,17 @@
      "prijs": "€ 189,00",
      "titel": "145 Eerste maand gratis-Rotterdam",
      "url": "https://xlboxnederland.nl/garagebox/rotterdam-145-eerste-maand-gratis/"
+    },
+    {
+     "kenmerken": [
+      "36 m²",
+      "2e etage",
+      "275cm (H)",
+      "890x400x300 (LxBxH)"
+     ],
+     "prijs": "€ 600,00",
+     "titel": "154-Rotterdam",
+     "url": "https://xlboxnederland.nl/garagebox/rotterdam-154/"
     },
     {
      "kenmerken": [
@@ -2044,8 +2013,8 @@
       "339x341x300 (LxBxH)"
      ],
      "prijs": "€ 200,00",
-     "titel": "167-Rotterdam",
-     "url": "https://xlboxnederland.nl/garagebox/rotterdam-167/"
+     "titel": "167 eerste 2 maand gratis-Rotterdam",
+     "url": "https://xlboxnederland.nl/garagebox/rotterdam-167-eerste-2-maand-gratis/"
     },
     {
      "kenmerken": [
@@ -2055,8 +2024,8 @@
       "339x341x300 (LxBxH)"
      ],
      "prijs": "€ 200,00",
-     "titel": "168-Rotterdam",
-     "url": "https://xlboxnederland.nl/garagebox/rotterdam-168/"
+     "titel": "168 eerste 2 maand gratis-Rotterdam",
+     "url": "https://xlboxnederland.nl/garagebox/rotterdam-168-eerste-2-maand-gratis/"
     },
     {
      "kenmerken": [
@@ -2115,6 +2084,28 @@
     },
     {
      "kenmerken": [
+      "16 m²",
+      "2e etage",
+      "275cm (H)",
+      "405x400x300 (LxBxH)"
+     ],
+     "prijs": "€ 290,00",
+     "titel": "180-Rotterdam",
+     "url": "https://xlboxnederland.nl/garagebox/rotterdam-180/"
+    },
+    {
+     "kenmerken": [
+      "11 m²",
+      "2e etage",
+      "275cm (H)",
+      "405x273x300 (LxBxH)"
+     ],
+     "prijs": "€ 183,00",
+     "titel": "182-Rotterdam",
+     "url": "https://xlboxnederland.nl/garagebox/rotterdam-182/"
+    },
+    {
+     "kenmerken": [
       "11 m²",
       "2e etage",
       "275cm (H)",
@@ -2132,8 +2123,8 @@
       "405x400x300 (LxBxH)"
      ],
      "prijs": "€ 267,00",
-     "titel": "189-Rotterdam",
-     "url": "https://xlboxnederland.nl/garagebox/rotterdam-189/"
+     "titel": "189 eerste maand gratis-Rotterdam",
+     "url": "https://xlboxnederland.nl/garagebox/rotterdam-189-eerste-maand-gratis/"
     },
     {
      "kenmerken": [
@@ -2178,6 +2169,28 @@
      "prijs": "€ 267,00",
      "titel": "193-Rotterdam",
      "url": "https://xlboxnederland.nl/garagebox/rotterdam-193/"
+    },
+    {
+     "kenmerken": [
+      "16 m²",
+      "2e etage",
+      "275cm (H)",
+      "400x400x300 (LxBxH)"
+     ],
+     "prijs": "€ 267,00",
+     "titel": "195-Rotterdam",
+     "url": "https://xlboxnederland.nl/garagebox/rotterdam-195/"
+    },
+    {
+     "kenmerken": [
+      "23 m²",
+      "2e etage",
+      "275cm (H)",
+      "566x405x300 (LxBxH)"
+     ],
+     "prijs": "€ 383,00",
+     "titel": "199-Rotterdam",
+     "url": "https://xlboxnederland.nl/garagebox/rotterdam-199/"
     },
     {
      "kenmerken": [
@@ -2247,6 +2260,17 @@
     },
     {
      "kenmerken": [
+      "11 m²",
+      "2e etage",
+      "275cm (H)",
+      "405x273x300 (LxBxH)"
+     ],
+     "prijs": "€ 183,00",
+     "titel": "215-Rotterdam",
+     "url": "https://xlboxnederland.nl/garagebox/rotterdam-215/"
+    },
+    {
+     "kenmerken": [
       "23 m²",
       "3e etage",
       "250cm (H)",
@@ -2264,8 +2288,8 @@
       "710x300x275 (LxBxH)"
      ],
      "prijs": "€ 333,00",
-     "titel": "222-Rotterdam",
-     "url": "https://xlboxnederland.nl/garagebox/rotterdam-222/"
+     "titel": "222 eerste 2 maand gratis-Rotterdam",
+     "url": "https://xlboxnederland.nl/garagebox/rotterdam-222-eerste-2-maand-gratis/"
     },
     {
      "kenmerken": [
@@ -2310,6 +2334,17 @@
      "prijs": "€ 403,00",
      "titel": "24-Rotterdam",
      "url": "https://xlboxnederland.nl/garagebox/rotterdam-24/"
+    },
+    {
+     "kenmerken": [
+      "24 m²",
+      "3e etage",
+      "250cm (H)",
+      "692x350x275 (LxBxH)"
+     ],
+     "prijs": "€ 396,00",
+     "titel": "240-Rotterdam",
+     "url": "https://xlboxnederland.nl/garagebox/rotterdam-240/"
     },
     {
      "kenmerken": [
@@ -2387,6 +2422,17 @@
      "prijs": "€ 459,00",
      "titel": "253-Rotterdam",
      "url": "https://xlboxnederland.nl/garagebox/rotterdam-253/"
+    },
+    {
+     "kenmerken": [
+      "24 m²",
+      "3e etage",
+      "225cm (H)",
+      "732x325x250 (LxBxH)"
+     ],
+     "prijs": "€ 380,00",
+     "titel": "257-Rotterdam",
+     "url": "https://xlboxnederland.nl/garagebox/rotterdam-257/"
     },
     {
      "kenmerken": [
@@ -2522,6 +2568,28 @@
     },
     {
      "kenmerken": [
+      "12 m²",
+      "3e etage",
+      "225cm (H)",
+      "339x341x250 (LxBxH)"
+     ],
+     "prijs": "€ 190,00",
+     "titel": "276-Rotterdam",
+     "url": "https://xlboxnederland.nl/garagebox/rotterdam-276/"
+    },
+    {
+     "kenmerken": [
+      "12 m²",
+      "3e etage",
+      "225cm (H)",
+      "339x341x250 (LxBxH)"
+     ],
+     "prijs": "€ 190,00",
+     "titel": "277-Rotterdam",
+     "url": "https://xlboxnederland.nl/garagebox/rotterdam-277/"
+    },
+    {
+     "kenmerken": [
       "16 m²",
       "3e etage",
       "225cm (H)",
@@ -2602,6 +2670,17 @@
       "14 m²",
       "3e etage",
       "250cm (H)",
+      "405x348x275 (LxBxH)"
+     ],
+     "prijs": "€ 222,00",
+     "titel": "292-Rotterdam",
+     "url": "https://xlboxnederland.nl/garagebox/rotterdam-292/"
+    },
+    {
+     "kenmerken": [
+      "14 m²",
+      "3e etage",
+      "250cm (H)",
       "405x352x275 (LxBxH)"
      ],
      "prijs": "€ 222,00",
@@ -2638,8 +2717,41 @@
       "400x400x275 (LxBxH)"
      ],
      "prijs": "€ 253,00",
+     "titel": "301-Rotterdam",
+     "url": "https://xlboxnederland.nl/garagebox/rotterdam-301/"
+    },
+    {
+     "kenmerken": [
+      "16 m²",
+      "3e etage",
+      "250cm (H)",
+      "400x400x275 (LxBxH)"
+     ],
+     "prijs": "€ 253,00",
      "titel": "302-Rotterdam",
      "url": "https://xlboxnederland.nl/garagebox/rotterdam-302/"
+    },
+    {
+     "kenmerken": [
+      "24 m²",
+      "3e etage",
+      "250cm (H)",
+      "585x405x275 (LxBxH)"
+     ],
+     "prijs": "€ 380,00",
+     "titel": "306-Rotterdam",
+     "url": "https://xlboxnederland.nl/garagebox/rotterdam-306/"
+    },
+    {
+     "kenmerken": [
+      "15 m²",
+      "3e etage",
+      "250cm (H)",
+      "400x380x275 (LxBxH)"
+     ],
+     "prijs": "€ 238,00",
+     "titel": "307-Rotterdam",
+     "url": "https://xlboxnederland.nl/garagebox/rotterdam-307/"
     },
     {
      "kenmerken": [
@@ -2720,6 +2832,28 @@
     },
     {
      "kenmerken": [
+      "14 m²",
+      "3e etage",
+      "250cm (H)",
+      "405x348x275 (LxBxH)"
+     ],
+     "prijs": "€ 222,00",
+     "titel": "319-Rotterdam",
+     "url": "https://xlboxnederland.nl/garagebox/rotterdam-319/"
+    },
+    {
+     "kenmerken": [
+      "16 m²",
+      "3e etage",
+      "250cm (H)",
+      "405x400x275 (LxBxH)"
+     ],
+     "prijs": "€ 253,00",
+     "titel": "323-Rotterdam",
+     "url": "https://xlboxnederland.nl/garagebox/rotterdam-323/"
+    },
+    {
+     "kenmerken": [
       "21 m²",
       "3e etage",
       "250cm (H)",
@@ -2792,6 +2926,17 @@
       "710x350x300 (LxBxH)"
      ],
      "prijs": "€ 438,00",
+     "titel": "44-Rotterdam",
+     "url": "https://xlboxnederland.nl/garagebox/rotterdam-44/"
+    },
+    {
+     "kenmerken": [
+      "25 m²",
+      "1e etage",
+      "275cm (H)",
+      "710x350x300 (LxBxH)"
+     ],
+     "prijs": "€ 438,00",
      "titel": "45-Rotterdam",
      "url": "https://xlboxnederland.nl/garagebox/rotterdam-45/"
     },
@@ -2847,8 +2992,8 @@
       "324x335x300 (LxBxH)"
      ],
      "prijs": "€ 193,00",
-     "titel": "52-Rotterdam",
-     "url": "https://xlboxnederland.nl/garagebox/rotterdam-52/"
+     "titel": "52 eerste maand gratis-Rotterdam",
+     "url": "https://xlboxnederland.nl/garagebox/rotterdam-52-eerste-maand-gratis/"
     },
     {
      "kenmerken": [
@@ -2871,6 +3016,17 @@
      "prijs": "€ 578,00",
      "titel": "56 EERSTE MAAND GRATIS-Rotterdam",
      "url": "https://xlboxnederland.nl/garagebox/rotterdam-56-eerste-maand-gratis/"
+    },
+    {
+     "kenmerken": [
+      "31 m²",
+      "1e etage",
+      "275cm (H)",
+      "824x371x300 (LxBxH)"
+     ],
+     "prijs": "€ 543,00",
+     "titel": "59-Rotterdam",
+     "url": "https://xlboxnederland.nl/garagebox/rotterdam-59/"
     },
     {
      "kenmerken": [
@@ -3034,8 +3190,8 @@
       "405x273x300 (LxBxH)"
      ],
      "prijs": "€ 193,00",
-     "titel": "81-Rotterdam",
-     "url": "https://xlboxnederland.nl/garagebox/rotterdam-81/"
+     "titel": "81 eerste maand gratis-Rotterdam",
+     "url": "https://xlboxnederland.nl/garagebox/rotterdam-81-eerste-maand-gratis/"
     },
     {
      "kenmerken": [
@@ -3135,22 +3291,11 @@
      "prijs": "€ 280,00",
      "titel": "95-Rotterdam",
      "url": "https://xlboxnederland.nl/garagebox/rotterdam-95/"
-    },
-    {
-     "kenmerken": [
-      "16 m²",
-      "1e etage",
-      "275cm (H)",
-      "400x400x300 (LxBxH)"
-     ],
-     "prijs": "€ 280,00",
-     "titel": "96-Rotterdam",
-     "url": "https://xlboxnederland.nl/garagebox/rotterdam-96/"
     }
    ]
   },
   "Zoetermeer": {
-   "aantal": 2,
+   "aantal": 3,
    "boxen": [
     {
      "kenmerken": [
@@ -3173,6 +3318,17 @@
      "prijs": "€ 460,00",
      "titel": "3.08-Zoetermeer",
      "url": "https://xlboxnederland.nl/garagebox/zoetermeer-3-08/"
+    },
+    {
+     "kenmerken": [
+      "12 m²",
+      "3e etage",
+      "250cm (H)",
+      "375x312x300 (LxBxH)"
+     ],
+     "prijs": "€ 210,00",
+     "titel": "3.31 (1-3-2027)-Zoetermeer",
+     "url": "https://xlboxnederland.nl/garagebox/zoetermeer-3-31-1-3-2027/"
     }
    ]
   }
@@ -3182,8 +3338,8 @@
   "Nijmegen"
  ],
  "totaal": {
-  "gelezen": 272,
-  "huur": 269,
-  "site": 272
+  "gelezen": 286,
+  "huur": 284,
+  "site": 286
  }
 }
