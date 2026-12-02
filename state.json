@@ -172,7 +172,7 @@
  },
  "fout_gemeld": false,
  "fouten": 0,
- "hartslag": "2026-12-01",
+ "hartslag": "2026-12-02",
  "locaties": {
   "Arnhem": {
    "aantal": 1,
@@ -191,7 +191,7 @@
    ]
   },
   "Gouda": {
-   "aantal": 38,
+   "aantal": 39,
    "boxen": [
     {
      "kenmerken": [
@@ -401,6 +401,17 @@
      "prijs": "€ 200,00",
      "titel": "2.83 (177)-Gouda",
      "url": "https://xlboxnederland.nl/garagebox/gouda-2-83-177/"
+    },
+    {
+     "kenmerken": [
+      "12 m²",
+      "3e etage",
+      "275cm (H)",
+      "395x305x300 (LxBxH)"
+     ],
+     "prijs": "€ 185,00",
+     "titel": "3.04 (185) Eerste maand gratis-Gouda",
+     "url": "https://xlboxnederland.nl/garagebox/gouda-3-04-185-eerste-maand-gratis/"
     },
     {
      "kenmerken": [
@@ -1750,7 +1761,7 @@
    ]
   },
   "Rotterdam": {
-   "aantal": 140,
+   "aantal": 139,
    "boxen": [
     {
      "kenmerken": [
@@ -1839,17 +1850,6 @@
      "prijs": "€ 483,00",
      "titel": "128 EERSTE MAAND GRATIS-Rotterdam",
      "url": "https://xlboxnederland.nl/garagebox/rotterdam-128-eerste-maand-gratis/"
-    },
-    {
-     "kenmerken": [
-      "21 m²",
-      "2e etage",
-      "275cm (H)",
-      "710x300x300 (LxBxH)"
-     ],
-     "prijs": "€ 350,00",
-     "titel": "129-Rotterdam",
-     "url": "https://xlboxnederland.nl/garagebox/rotterdam-129/"
     },
     {
      "kenmerken": [
@@ -2145,8 +2145,8 @@
       "709x405x300 (LxBxH)"
      ],
      "prijs": "€ 483,00",
-     "titel": "191-Rotterdam",
-     "url": "https://xlboxnederland.nl/garagebox/rotterdam-191/"
+     "titel": "191 EERSTE MAAND GRATIS-Rotterdam",
+     "url": "https://xlboxnederland.nl/garagebox/rotterdam-191-eerste-maand-gratis/"
     },
     {
      "kenmerken": [
@@ -2420,8 +2420,8 @@
       "410x705x275 (LxBxH)"
      ],
      "prijs": "€ 459,00",
-     "titel": "253-Rotterdam",
-     "url": "https://xlboxnederland.nl/garagebox/rotterdam-253/"
+     "titel": "253 EERSTE MAAND GRATIS-Rotterdam",
+     "url": "https://xlboxnederland.nl/garagebox/rotterdam-253-eerste-maand-gratis/"
     },
     {
      "kenmerken": [
@@ -2442,8 +2442,8 @@
       "890x400x250 (LxBxH)"
      ],
      "prijs": "€ 570,00",
-     "titel": "259-Rotterdam",
-     "url": "https://xlboxnederland.nl/garagebox/rotterdam-259/"
+     "titel": "259 EERSTE MAAND GRATIS-Rotterdam",
+     "url": "https://xlboxnederland.nl/garagebox/rotterdam-259-eerste-maand-gratis/"
     },
     {
      "kenmerken": [
@@ -3295,7 +3295,7 @@
    ]
   },
   "Zoetermeer": {
-   "aantal": 4,
+   "aantal": 5,
    "boxen": [
     {
      "kenmerken": [
@@ -3307,6 +3307,17 @@
      "prijs": "€ 225,00",
      "titel": "0.03-Zoetermeer",
      "url": "https://xlboxnederland.nl/garagebox/zoetermeer-0-03/"
+    },
+    {
+     "kenmerken": [
+      "13 m²",
+      "1e etage",
+      "250cm (H)",
+      "400x320x300 (LxBxH)"
+     ],
+     "prijs": "€ 205,00",
+     "titel": "1.16-Zoetermeer",
+     "url": "https://xlboxnederland.nl/garagebox/zoetermeer-1-16/"
     },
     {
      "kenmerken": [
@@ -3349,8 +3360,8 @@
   "Nijmegen"
  ],
  "totaal": {
-  "gelezen": 287,
-  "huur": 285,
-  "site": 287
+  "gelezen": 288,
+  "huur": 286,
+  "site": 288
  }
 }
