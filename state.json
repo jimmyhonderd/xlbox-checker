@@ -172,7 +172,7 @@
  },
  "fout_gemeld": false,
  "fouten": 0,
- "hartslag": "2026-12-03",
+ "hartslag": "2026-12-04",
  "locaties": {
   "Arnhem": {
    "aantal": 1,
@@ -191,7 +191,7 @@
    ]
   },
   "Gouda": {
-   "aantal": 39,
+   "aantal": 38,
    "boxen": [
     {
      "kenmerken": [
@@ -577,17 +577,6 @@
      "prijs": "€ 289,00",
      "titel": "4.40 (315)-Gouda",
      "url": "https://xlboxnederland.nl/garagebox/gouda-4-40-315/"
-    },
-    {
-     "kenmerken": [
-      "21 m²",
-      "4e etage",
-      "275cm (H)",
-      "525x400x300 (LxBxH)"
-     ],
-     "prijs": "€ 289,00",
-     "titel": "4.44 (319) 1eMND GRATIS-Gouda",
-     "url": "https://xlboxnederland.nl/garagebox/gouda-4-44-319-1emnd-gratis/"
     },
     {
      "kenmerken": [
@@ -1897,12 +1886,12 @@
     },
     {
      "kenmerken": [
-      "16 m²",
+      "20 m²",
       "2e etage",
       "275cm (H)",
       "352x467x300 (LxBxH)"
      ],
-     "prijs": "€ 267,00",
+     "prijs": "€ 350,00",
      "titel": "142 eerste maand gratis-Rotterdam",
      "url": "https://xlboxnederland.nl/garagebox/rotterdam-142-eerste-maand-gratis/"
     },
@@ -2155,7 +2144,7 @@
       "275cm (H)",
       "405x400x300 (LxBxH)"
      ],
-     "prijs": "€ 267,00",
+     "prijs": "€ 275,00",
      "titel": "189 eerste maand gratis-Rotterdam",
      "url": "https://xlboxnederland.nl/garagebox/rotterdam-189-eerste-maand-gratis/"
     },
@@ -3101,7 +3090,7 @@
       "275cm (H)",
       "324x335x300 (LxBxH)"
      ],
-     "prijs": "€ 193,00",
+     "prijs": "€ 198,00",
      "titel": "52 eerste maand gratis-Rotterdam",
      "url": "https://xlboxnederland.nl/garagebox/rotterdam-52-eerste-maand-gratis/"
     },
@@ -3310,7 +3299,7 @@
       "275cm (H)",
       "405x273x300 (LxBxH)"
      ],
-     "prijs": "€ 193,00",
+     "prijs": "€ 198,00",
      "titel": "81 eerste maand gratis-Rotterdam",
      "url": "https://xlboxnederland.nl/garagebox/rotterdam-81-eerste-maand-gratis/"
     },
@@ -3514,8 +3503,8 @@
   "Nijmegen"
  ],
  "totaal": {
-  "gelezen": 302,
-  "huur": 300,
-  "site": 302
+  "gelezen": 301,
+  "huur": 299,
+  "site": 301
  }
 }
