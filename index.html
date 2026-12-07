@@ -87,13 +87,11 @@ footer{display:grid;gap:10px}
 <script>
 (function(){
   'use strict';
-  var REPO = 'jimmyhonderd/xlbox-checker';
-  var API = 'https://api.github.com/repos/' + REPO;
-  var RAW = 'https://raw.githubusercontent.com/' + REPO + '/main/state.json';
+  var WORKER = 'https://xlbox-checker.jimmyhonderd.workers.dev';
   var BEWAAR = 'xlbox-laatste';
   var BEWAAR_LOC = 'xlbox-locatie';
   var STANDAARD_LOC = 'Arnhem';
-  var ACHTER_NA_MIN = 75;   // checker hoort elk kwartier te lopen; GitHub is soms traag
+  var ACHTER_NA_MIN = 75;   // checker loopt elk half uur; twee gemiste rondes = achter
   var DEMO = /[?&]demo=1/.test(location.search);
   var LOC_UIT_URL = (location.search.match(/[?&]loc=([^&]+)/) || [])[1];
 
@@ -123,23 +121,14 @@ footer{display:grid;gap:10px}
     return uit;
   }
 
-  function haalState(){
-    return fetch(API + '/contents/state.json', {headers:{Accept:'application/vnd.github.raw+json'}, cache:'no-store'})
-      .then(function(r){ if(!r.ok) throw new Error('api ' + r.status); return r.json(); })
-      .catch(function(){
-        return fetch(RAW + '?t=' + Date.now(), {cache:'no-store'})
-          .then(function(r){ if(!r.ok) throw new Error('raw ' + r.status); return r.json(); });
-      });
-  }
-
-  function haalRun(){
-    return fetch(API + '/actions/workflows/check.yml/runs?per_page=1&status=completed', {cache:'no-store'})
-      .then(function(r){ if(!r.ok) throw new Error('runs ' + r.status); return r.json(); })
+  // De checker draait als Cloudflare Worker; die geeft de stand en het tijdstip van de laatste check in één keer.
+  function haalStand(){
+    return fetch(WORKER + '/state?t=' + Date.now(), {cache:'no-store'})
+      .then(function(r){ if(!r.ok) throw new Error('worker ' + r.status); return r.json(); })
       .then(function(j){
-        var run = j.workflow_runs && j.workflow_runs[0];
-        return run ? {tijd: run.updated_at, ok: run.conclusion === 'success'} : null;
-      })
-      .catch(function(){ return null; });   // tijdstip is bijzaak; de stand zelf telt
+        if (!j || !j.state) throw new Error('geen stand');
+        return {state: j.state, run: j.check ? {tijd: j.check.tijd, ok: j.check.ok !== false} : null};
+      });
   }
 
   function demoStand(){
@@ -267,7 +256,7 @@ footer{display:grid;gap:10px}
     var tot = stand.state && stand.state.totaal;
     if (tot && tot.gelezen < tot.site)
       meldingen.push('De checker kon ' + (tot.site - tot.gelezen) + ' van de ' + tot.site + ' boxen niet lezen; de aantallen kunnen te laag zijn.');
-    if (stand.run && stand.run.ok === false) meldingen.push('De laatste check op GitHub is mislukt.');
+    if (stand.run && stand.run.ok === false) meldingen.push('De laatste check is mislukt.');
     if (stand.run && stand.run.tijd && Date.now() - Date.parse(stand.run.tijd) > ACHTER_NA_MIN * 60000)
       meldingen.push('De checker loopt achter: de laatste check was ' + geleden(Date.parse(stand.run.tijd)) + '.');
 
@@ -286,8 +275,8 @@ footer{display:grid;gap:10px}
       teken(fout);
     };
     if (DEMO) { stand = demoStand(); klaar(false); return; }
-    Promise.all([haalState(), haalRun()]).then(function(r){
-      stand = {state: r[0], run: r[1], opgehaald: Date.now()};
+    haalStand().then(function(r){
+      stand = {state: r.state, run: r.run, opgehaald: Date.now()};
       try { localStorage.setItem(BEWAAR, JSON.stringify(stand)); } catch(e){}
       klaar(false);
     }).catch(function(){

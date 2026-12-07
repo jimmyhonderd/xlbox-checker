@@ -1,0 +1,46 @@
+name: XLBox koppelen
+
+# De check zelf draait sinds 7 dec 2026 elk half uur als Cloudflare Worker
+# (code: branch xlbox-worker in jimmyhonderd/Vwab-arena). Deze workflow geeft alleen het
+# geheime ntfy-topic door aan de worker en kan een testmelding of een directe check starten.
+on:
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "Stuur een testmelding naar je telefoon"
+        type: boolean
+        default: false
+      check:
+        description: "Doe nu meteen een check"
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+    paths: [".github/workflows/koppel.yml"]
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  koppel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - name: Topic doorgeven aan de worker
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          WORKER: https://xlbox-checker.jimmyhonderd.workers.dev
+          TEST: ${{ inputs.test && 'true' || 'false' }}
+          CHECK: ${{ (github.event_name == 'push' || inputs.check) && 'true' || 'false' }}
+        run: |
+          set -e
+          [ -n "$NTFY_TOPIC" ] || { echo "NTFY_TOPIC ontbreekt"; exit 1; }
+          JWT=$(curl -sS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=xlbox-worker" | jq -r .value)
+          jq -n --arg t "$NTFY_TOPIC" --argjson test "$TEST" --argjson check "$CHECK" --slurpfile s state.json \
+            '{ntfy_topic:$t, test:$test, check:$check, oude_stand:$s[0]}' > body.json
+          CODE=$(curl -sS -o uit.json -w "%{http_code}" -X POST "$WORKER/koppel" -H "Authorization: Bearer $JWT" -H "Content-Type: application/json" --data @body.json)
+          echo "HTTP $CODE"
+          jq . uit.json || cat uit.json
+          [ "$CODE" = "200" ]
