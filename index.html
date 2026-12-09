@@ -58,6 +58,10 @@ footer{display:grid;gap:10px}
   font:inherit;font-weight:700;font-size:14px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;cursor:pointer}
 .knop:active{background:#1d1d20}
 .knop[disabled]{opacity:.5}
+#bel{grid-column:1/-1}
+#bel.uit{background:var(--yel);border-color:var(--yel);color:#0a0a0b}
+#bel.aan{color:var(--yel);border-color:rgba(233,180,0,.45)}
+#bel[hidden]{display:none}
 @media (prefers-reduced-motion:no-preference){body.laden #groot{animation:adem 1.2s ease-in-out infinite alternate}}
 @keyframes adem{from{opacity:.45}to{opacity:1}}
 </style>
@@ -79,6 +83,7 @@ footer{display:grid;gap:10px}
   <footer>
     <p id="tijd">&nbsp;</p>
     <div class="knoppen">
+      <button class="knop uit" id="bel" type="button" hidden>Meldingen aan</button>
       <button class="knop" id="ververs" type="button">Ververs</button>
       <a class="knop" id="site" target="_blank" rel="noopener">XLBox-site ↗</a>
     </div>
@@ -296,8 +301,82 @@ footer{display:grid;gap:10px}
   setInterval(tekenTijd, 30000);
   ververs();
 
+  // ---------- meldingen: de app meldt dit toestel rechtstreeks aan bij de checker ----------
+  var bel = $('bel');
+  var kanPush = 'serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window && location.protocol === 'https:';
+  var abonnement = null;
+
+  function b64naarBytes(s){
+    s = (s + '===='.slice((s.length + 3) % 4 + 1)).replace(/-/g, '+').replace(/_/g, '/');
+    var bin = atob(s), u = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i);
+    return u;
+  }
+  function post(pad, body){
+    return fetch(WORKER + pad, {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(body)})
+      .then(function(r){ return r.json().catch(function(){ return {}; }).then(function(j){ j.http = r.status; return j; }); });
+  }
+  function belTekst(tekst, klasse){
+    bel.hidden = false; bel.disabled = false;
+    bel.textContent = tekst; bel.className = 'knop ' + klasse;
+  }
+  function belStand(){
+    if (!kanPush) { bel.hidden = true; return; }
+    if (Notification.permission === 'denied') { belTekst('Meldingen geblokkeerd', 'aan'); return; }
+    if (abonnement) belTekst('Meldingen staan aan · test', 'aan');
+    else belTekst('Meldingen aan', 'uit');
+  }
+  function even(tekst){
+    belTekst(tekst, 'aan');
+    setTimeout(belStand, 3500);
+  }
+  function zetAan(){
+    bel.disabled = true; bel.textContent = 'Bezig…';
+    Notification.requestPermission().then(function(antwoord){
+      if (antwoord !== 'granted') throw new Error('geen toestemming');
+      return Promise.all([navigator.serviceWorker.ready, fetch(WORKER + '/push/sleutel').then(function(r){ return r.json(); })]);
+    }).then(function(r){
+      return r[0].pushManager.subscribe({userVisibleOnly: true, applicationServerKey: b64naarBytes(r[1].sleutel)});
+    }).then(function(a){
+      return post('/push/aan', {abonnement: a.toJSON()}).then(function(j){
+        if (!j.ok) { return a.unsubscribe().then(function(){ throw new Error('aanmelden mislukt'); }); }
+        abonnement = a; belStand();
+      });
+    }).catch(function(e){
+      abonnement = null;
+      if (Notification.permission === 'denied') {
+        belStand();
+        toonBelHulp('Meldingen zijn op dit toestel geblokkeerd. Zet ze aan via de instellingen van je telefoon bij deze app (Meldingen) en tik daarna opnieuw.');
+      } else even('Niet gelukt · tik opnieuw');
+    });
+  }
+  function toonBelHulp(tekst){
+    var m = $('meld'); m.textContent = tekst; m.hidden = false;
+  }
+  function test(){
+    bel.disabled = true; bel.textContent = 'Test versturen…';
+    post('/push/test', {endpoint: abonnement.endpoint}).then(function(j){
+      if (j.ok) even('Test verstuurd');
+      else if (j.http === 404) { return abonnement.unsubscribe().then(function(){ abonnement = null; belStand(); }); }
+      else even('Test mislukt');
+    }).catch(function(){ even('Geen verbinding'); });
+  }
+  bel.addEventListener('click', function(){
+    if (!kanPush) return;
+    if (Notification.permission === 'denied') { toonBelHulp('Meldingen zijn op dit toestel geblokkeerd. Zet ze aan via de instellingen van je telefoon bij deze app (Meldingen) en tik daarna opnieuw.'); return; }
+    if (abonnement) test(); else zetAan();
+  });
+
   if ('serviceWorker' in navigator && location.protocol === 'https:') {
-    navigator.serviceWorker.register('sw.js').catch(function(){});
+    navigator.serviceWorker.register('sw.js').then(function(){
+      if (!kanPush) return;
+      return navigator.serviceWorker.ready.then(function(reg){ return reg.pushManager.getSubscription(); }).then(function(a){
+        abonnement = a;
+        belStand();
+        // Stil opnieuw aanmelden, zodat de checker dit toestel zeker kent.
+        if (a) post('/push/aan', {abonnement: a.toJSON(), stil: true}).catch(function(){});
+      });
+    }).catch(function(){ belStand(); });
   }
 })();
 </script>
