@@ -1,0 +1,23 @@
+name: XLBox meldingen nakijken
+
+# Kijkt welke meldingen de afgelopen 12 uur op het ntfy-topic zijn aangekomen (zonder het topic te tonen).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  kijk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Meldingen op het topic
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          T=$(printf '%s' "$NTFY_TOPIC" | tr -d '\r\n')
+          echo "topic: lengte ${#T}, alleen letters/cijfers/-/_: $(printf '%s' "$T" | grep -Eq '^[A-Za-z0-9_-]+$' && echo ja || echo NEE), spaties: $(printf '%s' "$NTFY_TOPIC" | grep -q '[[:space:]]' && echo JA || echo nee)"
+          CODE=$(curl -sS -o berichten.txt -w "%{http_code}" "https://ntfy.sh/$T/json?poll=1&since=12h")
+          echo "HTTP $CODE, aantal berichten: $(grep -c . berichten.txt || true)"
+          jq -r '[(.time|todate), .event, (.priority|tostring), .title] | @tsv' berichten.txt || head -c 300 berichten.txt
